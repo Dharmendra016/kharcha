@@ -78,6 +78,17 @@ finance apps want your bank login and send your data to someone's server. Kharch
 </td></tr>
 </table>
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.png"     width="19%" alt="Home" />
+  <img src="docs/screenshots/activity.png" width="19%" alt="Activity" />
+  <img src="docs/screenshots/reports.png"  width="19%" alt="Reports" />
+  <img src="docs/screenshots/review.png"   width="19%" alt="Review" />
+  <img src="docs/screenshots/settings.png" width="19%" alt="Settings" />
+</p>
+<p align="center"><sub>Home · Activity · Reports · Review · Settings</sub></p>
+
 ## 🚀 Getting started
 
 ### 1. Install
