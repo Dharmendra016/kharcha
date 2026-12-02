@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.dharay.kharcha.tests">
+<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+<application android:label="Kharcha tests"/>
+<instrumentation android:name="com.dharay.kharcha.DbInstrumentation" android:targetPackage="com.dharay.kharcha" android:functionalTest="true"/>
+</manifest>

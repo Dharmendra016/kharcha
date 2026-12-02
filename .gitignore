@@ -1,0 +1,47 @@
+# ── Build output ─────────────────────────────────────────────
+build/
+app/build/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.ap_
+
+# ── Signing keys (never commit) ──────────────────────────────
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+
+# ── Gradle ───────────────────────────────────────────────────
+.gradle/
+.kotlin/
+local.properties
+!gradle/wrapper/gradle-wrapper.jar
+
+# ── IDEs / editors ───────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+.cxx/
+.externalNativeBuild/
+captures/
+*.swp
+*~
+
+# ── OS junk ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Personal data (backups, exports, logs) ───────────────────
+*.log
+kharcha-backup*.json
+kharcha-*.csv
+
+# ── Local tooling ────────────────────────────────────────────
+.claude/
+
+# ── Personal notes ───────────────────────────────────────────
+CHANGELOG.md
